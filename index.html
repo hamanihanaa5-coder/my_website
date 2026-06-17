@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مخيم وحدة المتقدم | فوج إحسان الرويبة</title>
+    <style>
+        :root {
+            --primary-color: #1b4d3e; /* الأخضر الكشفي */
+            --secondary-color: #d4af37; /* الذهبي الكشفي */
+            --dark-color: #2b2b2b;
+            --light-color: #f4f7f6;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--light-color);
+            color: var(--dark-color);
+        }
+
+        /* الهيدر / رأس الصفحة */
+        header {
+            background-color: var(--primary-color);
+            color: white;
+            text-align: center;
+            padding: 2rem 1rem;
+            border-bottom: 5px solid var(--secondary-color);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+
+        header p {
+            margin: 0.5rem 0 0;
+            font-size: 1.2rem;
+            color: var(--secondary-color);
+        }
+
+        /* الحاوية الرئيسية */
+        .container {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        /* قسم الترحيب */
+        .intro {
+            text-align: center;
+            background: white;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            margin-bottom: 2rem;
+        }
+
+        /* قسم الهيكلة القيادية */
+        .scout-leaders {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .scout-leaders h2 {
+            color: var(--primary-color);
+            position: relative;
+            display: inline-block;
+            padding-bottom: 10px;
+        }
+
+        .scout-leaders h2::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 25%;
+            width: 50%;
+            height: 3px;
+            background-color: var(--secondary-color);
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .card {
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            padding: 1.5rem;
+            transition: transform 0.3s ease;
+            border-top: 4px solid var(--primary-color);
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card .role {
+            font-size: 0.9rem;
+            color: #777;
+            text-transform: uppercase;
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+        }
+
+        .card .name {
+            font-size: 1.3rem;
+            color: var(--primary-color);
+            font-weight: bold;
+        }
+
+        /* تمييز منصب العريف */
+        .card.leader {
+            border-top: 4px solid var(--secondary-color);
+            background-color: #fffdf3;
+        }
+
+        /* الفوتر / أسفل الصفحة */
+        footer {
+            background-color: var(--dark-color);
+            color: white;
+            text-align: center;
+            padding: 1rem 0;
+            margin-top: 4rem;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- رأس الصفحة -->
+    <header>
+        <h1>المخيم الكشفي الصيفي  ترفيهي </h1>
+        <p>الكشافة الإسلامية الجزائرية | فوج إحسان - الرويبة</p>
+        <p style="font-size: 1rem; color: #fff;">كن مستعد</p>
+    </header>
+
+    <div class="container">
+        
+        <!-- مقدمة عن المخيم -->
+        <section class="intro">
+            <h2>مرحباً بكم في فضاء وحدة المتقدم</h2>
+            <p>مرحباً بجميع الكشافين والزوار في الموقع الرسمي لمخيم وحدة المتقدم. هنا نلتقي لنصنع الذكريات، نتعلم الاعتماد على النفس، ونرسخ قيم المواطنة والخدمة العامة تحت شعار "كن مستعداً".</p>
+        </section>
+
+        <!-- قسم هيكلة القيادة للوحدة -->
+        <section class="scout-leaders">
+            <h2>هيكلةالوحدةالكشاف المتقدم</h2>
+            
+            <div class="grid">
+                
+                <!-- أولاً: العريف -->
+                <div class="card leader">
+                    <div class="role">🏆 أولاً: عريف الطليعة</div>
+                    <div class="name">عبد الرؤوف بن تورة</div>
+                </div>
+
+                <!-- ثانياً: نائب العريف -->
+                <div class="card">
+                    <div class="role">🥈 ثانياً: نائب العريف</div>
+                    <div class="name">يوسف بولقرون</div>
+                </div>
+
+                <!-- ثالثاً: أمين السر -->
+                <div class="card">
+                    <div class="role">📝 ثالثاً: أمين السر</div>
+                    <div class="name">عبد الرؤوف بولكفوف</div>
+                </div>
+
+                <!-- رابعاً: أمين الركن -->
+                <div class="card">
+                    <div class="role">🏕️ رابعاً: أمين الركن</div>
+                    <div class="name">سفيان حماني</div>
+                </div>
+
+    </div>
+<!-- العنوان الثاني: قسم الخريطة الجغرافية للمخيم -->
+        <section>
+            <div class="section-title">🗺️ الخريطة الجغرافية للمخيم</div>
+            <div class="title-divider"></div>
+            <div class="section-desc">مخطط مرئي يوضح الأماكن والمرافق اللوجستية وتوزيعها الميداني داخل أرض مخيم وحدة المتقدم.</div>
+            <div style="max-width: 850px; width: 100%; margin: 0 auto; overflow: hidden;">
+
+    <img src="https://i.postimg.cc/ydK6VXtt/Gemini-Generated-Image-hg7opmhg7opmhg7o-(1).png"
+    " alt="الخريطة الجغرافية للمخيم" style="width: 100%; height: auto; display: block;">
+
+</div>
+                  <section>
+           
+ 
